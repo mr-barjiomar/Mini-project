@@ -1,0 +1,32 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="team" Id="home">
+                <h3>HOME</h3>
+                <div class="scor" id="scor1" ></div>
+                <div class="btn">
+                    <button onclick="addscor1()">+1</button>
+                    <button onclick="addscor2()">+2</button>
+                    <button onclick="addscor3()">+3</button>
+                </div>
+            </div>
+            <div class="team" id="guest">
+                <h3>GUEST</h3>
+                <div class="scor" id="scor2" ></div>
+                <div class="btn">
+                    <button onclick="addscor4()">+1</button>
+                    <button onclick="addscor5()">+2</button>
+                    <button onclick="addscor6()">+3</button>
+                </div>
+            </div>
+            
+        </div>
+        <div class="rstbtn">
+            <button id="reset" onclick="reset()">RESET</button>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>
